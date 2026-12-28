@@ -22,16 +22,22 @@ table{border-collapse:collapse;width:100%}small{color:var(--mute)}
 <h1>Ticket Help Portal</h1>
 <p>Helps a passenger who can’t travel choose a legal option. It never sells or transfers tickets. Independent concept, not an IRCTC or Indian Railways service.</p>
 <h2 id="try">Prototype: check your options</h2>
+<p><strong>Don’t buy or sell tickets through chat groups.</strong> A ticket in another person’s name is not valid for you.</p>
 <div class="box">
-<label for="dep">Train departure from your boarding station</label><input id="dep" type="datetime-local">
-<label for="fare">Total ticket fare (₹)</label><input id="fare" type="number" min="1" inputmode="numeric">
-<label for="type">Ticket</label><select id="type"><option value="c">Confirmed</option><option value="t">Confirmed Tatkal</option><option value="w">RAC or waiting list</option></select>
+<label for="date">Journey date</label><input id="date" type="date">
+<label for="time">Departure time at your boarding station</label><input id="time" type="time">
+<label for="from">From</label><input id="from" placeholder="KLBG">
+<label for="to">To</label><input id="to" placeholder="YPR">
+<label for="train">Train number (optional)</label><input id="train" inputmode="numeric" maxlength="5">
+<label for="cls">Class</label><select id="cls"><option>SL</option><option>3A</option><option>2A</option><option>1A</option><option>CC</option><option>2S</option></select>
+<label for="status">Status</label><select id="status"><option value="c">Confirmed</option><option value="r">RAC</option><option value="w">Waiting list</option></select>
+<label for="tatkal">Tatkal ticket?</label><select id="tatkal"><option value="">No</option><option value="y">Yes</option></select>
+<label for="fare">Total fare (₹)</label><input id="fare" type="number" min="1" inputmode="numeric">
 <label for="who">Who would travel instead?</label><select id="who"><option value="none">Nobody</option><option value="fam">Parent, sibling, child or spouse</option><option value="gov">Government colleague, on official duty</option><option value="grp">Member of my student, NCC or marriage group</option><option value="other">Friend or someone else</option></select>
 <label for="name">That person’s name (optional)</label><input id="name">
 <button id="go">Check my options</button>
 <div id="out" aria-live="polite"></div>
 </div>
-
 <p><small>Rules checked on 28 December 2026. This is an estimate, not legal advice.</small></p>
 </main>
 <script src="rules.js"></script>
