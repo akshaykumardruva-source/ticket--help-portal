@@ -1,2 +1,26 @@
-# ticket--help-portal
-Ticket Help Portal is an unofficial web tool for Indian Railways passengers who can't travel. It checks name change options, estimates cancellation deductions and drafts a request letter, without reselling tickets. Built with HTML, CSS and JavaScript, using manual input and tested rules.
+# Ticket Help Portal
+
+A small web tool for Indian Railways passengers who can't travel. It checks name change options, estimates cancellation deductions and drafts a request letter. It does **not** sell or transfer tickets.
+
+> Unofficial concept, not affiliated with IRCTC or Indian Railways.
+
+## Run
+Open `index.html` in a browser. No build step or server.
+
+## Test
+`node --test` (Node 18+)
+
+## How it works
+```mermaid
+flowchart LR
+  Form[index.html] --> UI[app.js] --> Rules[rules.js]
+```
+
+## Limitations
+- Manual input; no live PNR data
+- RAC and waiting list tickets are not covered
+- Flat cancellation charges are not calculated
+- Rules were checked against web sources on 28 Dec 2026 and may change
+
+## Built with
+HTML, CSS, JavaScript. Developed with help from an AI assistant.
